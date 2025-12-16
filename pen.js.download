@@ -1,0 +1,31 @@
+script.js;
+// Big Small
+function bigSmall(choice) {
+  let number = Math.floor(Math.random() * 10);
+  let result = number >= 5 ? "Big" : "Small";
+
+  document.getElementById("bsResult").innerText =
+  "Number: " +
+  number +
+  " | Result: " +
+  result + (
+  choice === result ? " ✅ Win" : " ❌ Lose");
+}
+
+// Number Game
+function numberGame() {
+  let user = document.getElementById("num").value;
+  let rand = Math.floor(Math.random() * 10);
+
+  document.getElementById("numResult").innerText =
+  "Number: " + rand + (user == rand ? " 🎉 Win" : " ❌ Lose");
+}
+
+// Color Game
+function colorGame(userColor) {
+  let colors = ["Red", "Green"];
+  let randColor = colors[Math.floor(Math.random() * 2)];
+
+  document.getElementById("colorResult").innerText =
+  "Color: " + randColor + (userColor === randColor ? " 🎉 Win" : " ❌ Lose");
+}
